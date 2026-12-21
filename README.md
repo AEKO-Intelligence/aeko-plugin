@@ -2,9 +2,11 @@
 
 > 한국어 버전은 아래를 참고하세요 → [한국어](#한국어-버전).
 
-Skills for cross-border ecommerce marketing in Claude, Codex, and Gemini CLI. Audit public sites and
-product pages, build PDP HTML, review advertising through your own connectors, measure traffic and AI
-visibility, operate guarded marketing workflows, and assemble a weekly read-and-propose loop.
+AI marketing for ecommerce: AEO and OpenAI Ads. These AEKO skills run in Claude, Codex, and Gemini CLI.
+Audit public sites and product pages, build PDP HTML, review advertising through your own connectors,
+measure traffic and AI visibility, operate guarded marketing workflows, and assemble a weekly
+read-and-propose loop. If you sell abroad, the same skills can track AI answers by country and draft
+content in each market's language.
 
 This repository ships **skills, supporting recipes, and evaluation guidance**. AEKO-backed tools come from the separate
 [AEKO MCP server](https://github.com/AEKO-Intelligence/aeko-mcp), hosted at
@@ -239,9 +241,11 @@ MIT
 
 # 한국어 버전
 
-Claude, Codex, Gemini CLI에서 사용하는 크로스보더 이커머스 마케팅 스킬 모음입니다. 공개 사이트와
-상품 페이지를 감사하고, PDP HTML을 만들고, 사용자의 자체 커넥터로 광고를 검토하고, 트래픽과 AI
-가시성을 측정하며, 보호된 마케팅 워크플로와 주간 읽기·제안 루프를 구성합니다.
+이커머스를 위한 AI 마케팅: AEO와 OpenAI 광고. Claude, Codex, Gemini CLI에서 사용하는 AEKO 스킬
+모음입니다. 공개 사이트와 상품 페이지를 감사하고, PDP HTML을 만들고, 사용자의 자체 커넥터로 광고를
+검토하고, 트래픽과 AI 가시성을 측정하며, 보호된 마케팅 워크플로와 주간 읽기·제안 루프를 구성합니다.
+해외에 판매한다면 같은 스킬로 국가별 AI 답변을 추적하고 각 시장의 언어로 콘텐츠 초안을 만들 수
+있습니다.
 
 이 저장소는 **스킬만 배포합니다**. AEKO 기반 도구는 별도의
 [AEKO MCP 서버](https://github.com/AEKO-Intelligence/aeko-mcp)에서 제공하며,
