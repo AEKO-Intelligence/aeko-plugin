@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.35.3] — 2026-12-21
+
+- Describe AEKO as AI marketing for ecommerce (AEO and OpenAI Ads) in the README (EN/KO) and the Codex listing's `shortDescription`. Selling abroad is now one use, not the headline. No skill or workflow changes.
+
 ## [0.35.2] — 2026-11-25
 
 - Start Shopify setup in Shopify Admin, clarify store permissions, and verify catalog sync status before reporting completion.
